@@ -6,6 +6,6 @@ First, download the forge file (These mods use 1.12.2 Forge)
 
 Download Forge Here: http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html
 
-![](https://imgur.com/a/sxOsOYK)
+![What The File Should Look Like](https://imgur.com/a/sxOsOYK)
 
 Once
